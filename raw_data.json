@@ -1,0 +1,22 @@
+{
+  "google": {
+    "name": "SPA Servicio para el Alma",
+    "category": "Centro de meditación",
+    "address": "07110, Panamá, Provincia de Panamá",
+    "phone": "6068-1693",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 6 a 9 a.m., De 6 a 11 p.m., Copiar el horario de atención"
+    },
+    "rating": "",
+    "review_count": "",
+    "reviews": [],
+    "photos_downloaded": []
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T21:30:23.743002"
+}
